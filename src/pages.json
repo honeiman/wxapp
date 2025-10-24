@@ -1,0 +1,967 @@
+{
+	"easycom": {
+		// "autoscan": true,
+		"custom": {
+			"^business-(.*)": "@/company-pages/components/business-$1.vue",
+			"^alumnus-(.*)": "@/alumnus/components/alumnus-$1.vue",
+			"recruiter-info-card": "@/pages/recruiter-info-card/recruiter-info-card.vue"
+		}
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		// {
+		// 	"path": "jdMap/mapIndex/mapIndex",
+		// 	"style": {
+		// 		"navigationStyle": "custom"
+		// 	}
+		// },
+		{
+			"path": "init/init/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+			// },
+			// {
+			// 	"path": "guidance/guidance",
+			// 	"style": {
+			// 		"navigationStyle": "custom"
+			// 	}
+		},
+		{
+			"path": "tabBar/home/index",
+			"style": {
+				"navigationBarTitleText": "RDR视聘",
+				"navigationStyle": "custom",
+				"onReachBottomDistance": 150
+			}
+		},
+		{
+			"path": "tabBar/message/index",
+			"style": {
+				"navigationBarTitleText": "消息",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true,
+				"onReachBottomDistance": 150
+			}
+		},
+		{
+			"path": "tabBar/rdr/index",
+			"style": {
+				"navigationBarTitleText": "公益招聘",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+
+			}
+		},
+		{
+			"path": "tabBar/upload/index",
+			"style": {
+				"navigationBarTitleText": "上传",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "tabBar/me/index",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "#00000",
+		"backgroundTextStyle": "dark",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#ffffff"
+	},
+	"subPackages": [{
+			"root": "pages/",
+			"pages": [{
+					"path": "enterprise/jd",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "search/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "search/publicsearch",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "auth/index",
+
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				// {
+				// 	"path": "to-message/index",
+				// 	"style": {
+				// 		"navigationStyle": "custom"
+				// 	}
+				// },
+				{
+					"path": "jdBoard-filter/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "career-filter/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "user-bbs/post-details",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "user-bbs/publish-post",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "quickly-register/personal-register",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "quickly-register/enterprise-register",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "qrcode-page/qrcode-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "live-streaming/push-live-room",
+					"style": {
+						"navigationStyle": "custom",
+						"disableScroll": true
+					}
+				},
+				{
+					"path": "live-streaming/subscribe-live",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "live-streaming/establish-live",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "live-streaming/play-live-room",
+					"style": {
+						"navigationStyle": "custom",
+						"disableScroll": true
+					}
+				}
+			]
+		},
+		{
+			"root": "util_pages/",
+			"pages": [{
+					"path": "apply-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "sign-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "curriculum-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "posts",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "place_list",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "share-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "jump",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "webV",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "marketing",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "activity",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "activity-detail",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "activity-sign-up",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "select-video-cover",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "promotion-page",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "JobPoster",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "appPoster",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "select-wxforward-cover",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "person-pages/",
+			"pages": [{
+					"path": "user",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "register/register",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "register/link-register",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "register/register-pay",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "full-page-video/full-page-video",
+					"style": {
+						"navigationStyle": "custom",
+						"disableScroll": true,
+						"titleNView": false
+					}
+				},
+				{
+					"path": "follow",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "fans",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "skill-light",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "default-resume",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "allVideo",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "nav-postJob",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "personalActivity",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "accumulatePoints",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "points-details",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "person-gallery/picture-timeLine",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "person-gallery/pictureUpload",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "person-gallery/gallery-detail",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "me-pages/",
+			"pages": [{
+					"path": "distinguishFace",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "distinguishID",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "identification",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "subscribe-talents",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "resume-set",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "jobDetail",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "me-collect-list",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "change-identity",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "set-auto-post",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "erweima",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "user-suggestion",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "join-company",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "privacy-setting",
+					"style": {
+						"navigationStyle": "custom",
+						"onReachBottomDistance": 50
+					}
+				},
+				{
+					"path": "privacy-block",
+					"style": {
+						"navigationStyle": "custom",
+						"onReachBottomDistance": 50
+					}
+				},
+				{
+					"path": "create-company",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "create-attest",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "search-join",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "job-seek-info",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "push-job",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "push-partner",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "uploadVideo",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "userUploadVideo",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "upload-resume",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "report-describe",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "report-video",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "about",
+					"style": {
+						// "navigationStyle": "custom"
+						"navigationBarBackgroundColor": "#034462",
+						"navigationBarTextStyle": "white"
+						// "navigationBarTitleText":"关于人大人"
+					}
+				},
+				{
+					"path": "add-education",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "add-jobs",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "visited-me",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "creat-company-step3",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "servicePage",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "shield-page/shield-enterprises",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "shield-page/shield-video",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "company-pages/",
+			"pages": [{
+					"path": "post-job",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "post-partner",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "admin-add",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "partner-attest",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "video-review",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "edit-position",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "all-position",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "edit-partner",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+
+				{
+					"path": "manageHR",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-card-settings",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-basic-info",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-skill",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-mainpage",
+					"style": {
+						"navigationStyle": "custom",
+						"disableScroll": true
+					}
+				},
+				{
+					"path": "HR-email",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-follow",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "bussiness-uploadPic",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "bussiness-albums",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "videoAdoptForCreater",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "business-appendix",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "certified-enterprise",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "alumnus",
+			"pages": [{
+					"path": "notice",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "alumni-Moments",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "collection-activities",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "my-activity",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "release-news",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "friends-moment",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "boardItem",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "megBoard",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "monents-item",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "emoji-card",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "liveRoom-list",
+					"style": {
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "release-news2",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "message/",
+			"pages": [{
+					"path": "TUI-Chat/chat",
+					// ,
+					// "style": {
+					//     "app-plus": { "softinputMode": "adjustResize"}
+					// }
+					"style": {
+						// "navigationBarBackgroundColor": "#034462",
+            "navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "TUI-Conversation/create-conversation/create",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "TUI-Group/create-group/create",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "TUI-Group/join-group/join",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "TUI-Group/memberprofile-group/memberprofile",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "TUI-Group/group-notice/group-notice",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "received-likes",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "system-notification",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "activity-notification",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "received-comment",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "leave-message",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "follow-message",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "system-message",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "search-message",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "ChatGPT/ChatGPT",
+					"style": {
+						"navigationStyle": "custom"
+						// "navigationBarBackgroundColor": "#034462",
+						// "navigationBarTextStyle": "white"
+					}
+				},
+				{
+					"path": "IM-recommand/IM-recommand",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		}
+	],
+	"tabBar": {
+		"custom": true,
+		"color": "#ffffff",
+		"selectedColor": "#d62f00",
+		"borderStyle": "black",
+		"backgroundColor": "#000000",
+		"list": [{
+				"pagePath": "tabBar/home/index",
+				"text": "我的"
+			},
+			{
+				"pagePath": "tabBar/message/index",
+				"text": "消息"
+			},
+			{
+				"pagePath": "tabBar/rdr/index",
+				"text": "公益招聘"
+			},
+			{
+				"pagePath": "tabBar/upload/index",
+				"text": ""
+			}, {
+				"pagePath": "tabBar/me/index",
+				"text": "我的"
+			}
+		]
+	},
+	"window": {
+
+	},
+	"usingComponents": {
+		"customtabbar": "custom-tab-bar/index"
+	},
+	"condition": { //模式配置，仅开发期间生效
+		"current": 11, //当前激活的模式(list 的索引项)
+		"list": [{
+			"name": "111",
+			"path": "util_pages/activity"
+
+		}]
+	}
+}

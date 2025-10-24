@@ -1,0 +1,14 @@
+<!--miniprogram/custom-tab-bar/index.wxml-->
+<view class="tab-bar" style="background-color: {{backGroundColor}};">
+  <view class="tab-bar-border"></view>
+  <view wx:for="{{list}}" wx:key="index" class="{{!item.text ? 'big' : ''}} tab-bar-item flex-1 item{{index}}" data-path="{{item.pagePath}}" data-index="{{index}}" bindtap="switchTab">
+	<image wx-if="{{selected === index}}"  src="{{item.selectedIconPath}}" mode="aspectFit"></image>
+	<image wx-if="{{selected !== index}}"  src="{{backGroundColor === 'white' ?  item.iconPath : item.writeIconPath}}" mode="aspectFit"></image>
+    <view class="btn-box" wx-if="{{item.text}}" style="color: {{selected === index ? selectedColor : backGroundColor === 'white' ? '#5a5a5a' : 'white'}}">
+		{{item.text}}
+	<!-- 	<button wx-if="{{index === 4}}" class="btn" type="default" open-type="getUserInfo" bindgetuserinfo="auth"></button> -->
+	</view>
+  </view>
+</view>	
+
+

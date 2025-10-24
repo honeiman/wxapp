@@ -1,0 +1,216 @@
+.tui-common-words-container {
+  width: 100vw;
+  height: auto;
+  z-index: 0;
+  top: calc(88rpx + constant(safe-area-inset-top));
+  top: calc(88rpx + env(safe-area-inset-top));
+}
+
+.tui-common-words-box {
+  width: 100%;
+  height: 40%;
+  bottom: 0;
+  background: rgba(255, 255, 255, 1);
+  padding-bottom: 68rpx;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+}
+
+.tui-common-words-title {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  padding-left: 40rpx;
+  padding-right: 40rpx;
+  padding-top: 48rpx;
+  font-family: PingFangSC-Medium;
+  font-size: 36rpx;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: 50rpx;
+}
+
+.tui-search-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  margin: 32rpx 40rpx;
+  width: 670rpx;
+  height: 80rpx;
+  background: #FFFFFF;
+  border-radius: 40rpx;
+  border-radius: 40rpx;
+  background-color: #F8F8F8;
+}
+
+.tui-searchcion {
+  display: inline-block;
+  margin-left: 24rpx;
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.tui-search-bar-input {
+  margin-left: 16rpx;
+  line-height: 40rpx;
+  font-size: 28rpx;
+  width: 100%;
+  display: inline-block;
+}
+
+.tui-common-words-list {
+  box-sizing: border-box;
+  width: 100%;
+  height: 150px;
+  background-color: #FFFFFF;
+  padding: 5px;
+}
+.tui-common-words-blank-list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 150px;
+  background-color: #FFFFFF;
+  padding: 5px;
+}
+.tui-common-words-item {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  min-height: 45px;
+  border-bottom: 2rpx solid #EEF0F3;
+  font-size: 14px;
+  color: #333333;
+  letter-spacing: .5px;
+  padding: 2px 0;
+}
+
+.item-text {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  word-break:break-all;
+}
+.item-icon {
+  width: 30px;
+  height: 30px;
+  margin: 0 3px;
+}
+
+.tui-common-words-button {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 35px;
+  padding: 10px 0 20px 0;
+  color: #fff;
+  background-color: #034462;
+}
+
+.button-item {
+  display: flex;
+  box-sizing: border-box;
+  width: 50%;
+  height: 100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.button-single{
+  width: 100%;
+}
+
+.button-item-icon {
+  width: 22px;
+  height: 22px;
+  margin: 0 2px 0 0;
+}
+
+.button-item-text {
+  font-size: 16px;
+}
+
+.tui-common-words-cover{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  background-color: rgba(0,0,0,0.5);
+}
+.edit-container{
+  display: flex;
+  flex-direction: column;
+  width: 80vw;
+  height: 280px;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 20px;
+}
+.edit-title{
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.edit-textarea-container{
+  position: relative;
+  flex: 1;
+  width: 100%;
+  height: 160px;
+  background-color: rgb(246,246,246);
+  border-radius: 5px;
+  box-sizing: border-box;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+.edit-textarea{
+  flex: 1;
+  width: 100%;
+  height: 150px;
+  box-sizing: border-box;
+}
+.edit-textarea-tip-number{
+  text-align: right;
+}
+.over-number{
+  color: red;
+}
+.edit-button{
+  display: flex;
+  flex-direction: row;
+}
+.edit-button-item{
+  padding: 0 25px;
+  font-size: 14px;
+}
+.edit-button-item::after{
+  border: none;
+}
+.edit-button-save-item{
+  color: #fff;
+  background-color: #034462;
+}
+.edit-button-item-disbale{
+  color: #9b9b9b;
+  background-color: rgb(228,228,228);
+}
+.tui-common-words-bulr-cover{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}

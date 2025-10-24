@@ -1,0 +1,109 @@
+@import './var';
+// 背景色
+.talents-bg {
+    // background: $talentsColor;
+	&>view {
+		height: 100%;
+	}
+    &>*,&>button,&>text,&>view {
+       background-color: $talentsColor;
+	   transition: ease .3s;
+       color: #fff;
+    }
+	&>button[disabled],&>button[loading][type=default]{
+		background-color: rgba($color: $talentsColor, $alpha: 0.7) !important;
+		 color: #fff;
+	}
+    button{
+       &.button-hover {
+           background-color: #034462;
+           color: #fff;
+       }
+    }
+}
+.recruiter-bg {
+    // background: $recruiterColor;
+	&>view {
+		height: 100%;
+	}
+    &>*,&>button,&>text,&>view {
+	   transition: ease .3s;
+       background-color: $recruiterColor;
+       color: #fff;
+    }
+	&>button[disabled],&>button[loading][type=default]{
+		background-color: rgba($color: $recruiterColor, $alpha: 0.7) !important;
+		 color: #fff;
+	}
+	
+    button{
+      &.button-hover {
+        background-color: #073044;
+        color: #fff;
+       }
+    }
+}
+
+// 字体颜色
+.talents-color {
+    color: $talentsColor;
+    &>*,&>button,&>text,&>view {
+        color: $talentsColor;
+    }
+}
+.recruiter-color {
+    color: $recruiterColor;
+    &>*,&>button,&>text,&>view {
+        color: $recruiterColor;
+    }
+}
+
+// 点击颜色-带边框
+.talents-link {
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    &:active,&.active {
+        border:1px solid $talentsColor;
+        color: $talentsColor;
+    }
+    &.bg {
+        background: $talentsColor;
+        color: #fff;
+    }
+}
+.recruiter-link {
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    &:active,&.active {
+        border:1px solid $recruiterColor;
+        color: $recruiterColor;
+    }
+    &.bg {
+        color: #fff;
+        background: $recruiterColor;
+    }
+}
+
+
+
+
+		.login-box-con {
+			.txt {
+				font-size: 14px;
+				display: inline-block;
+				margin-left: 36.23rpx;
+			}
+			.login-btn {
+				width: 250rpx;
+				margin: 27.17rpx 36.23rpx;
+				line-height: 72.46rpx;
+				font-size: 16px;
+				border-radius: 45.28rpx;
+				display: block;
+				border: 1.81rpx solid #cccccc;
+			
+				&:after {
+					display: none;
+				}
+			}
+		}

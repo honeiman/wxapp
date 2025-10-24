@@ -1,0 +1,17 @@
+.text-message {
+  max-width: 51vw;
+  padding-left: 10rpx;
+  /* word-wrap: break-word;
+  word-break: break-all; */
+}
+
+.message {
+  font-size: 28rpx;
+  /*  max-width: 51vw;
+  max-height: 110rpx;
+  display: flex; */
+}
+
+.message-body {
+  color: #fff;
+}
